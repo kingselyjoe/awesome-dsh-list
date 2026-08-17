@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>awesome-dsh-list · DSH 工具全量清单</title>
+<style>
+  :root { --accent:#4D6BFE; --dark:#1a1d29; --bg:#f7f8fb; --card:#fff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--dark); line-height:1.7; }
+  .hero { background:linear-gradient(135deg,#4D6BFE 0%,#7a5cff 100%); color:#fff; padding:60px 24px 50px; text-align:center; }
+  .hero h1 { font-size:2.2em; margin-bottom:12px; }
+  .hero p { font-size:1.05em; opacity:.92; max-width:720px; margin:0 auto; }
+  .hero .tag { display:inline-block; background:rgba(255,255,255,.18); border-radius:20px; padding:4px 16px; font-size:.85em; margin-top:16px; }
+  .wrap { max-width:960px; margin:0 auto; padding:32px 20px 64px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin:20px 0; }
+  .stat { background:var(--card); border-radius:10px; padding:18px; text-align:center; box-shadow:0 2px 10px rgba(0,0,0,.06); }
+  .stat b { display:block; font-size:1.8em; color:var(--accent); }
+  .stat span { font-size:.82em; color:#666; }
+  .card { background:var(--card); border-radius:12px; padding:24px; margin:16px 0; box-shadow:0 2px 12px rgba(0,0,0,.06); }
+  .card h2 { font-size:1.25em; margin-bottom:12px; color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:12px; margin-top:12px; }
+  .item { background:var(--bg); border-radius:8px; padding:12px 16px; font-size:.9em; }
+  .item b { display:block; margin-bottom:2px; }
+  .item span { color:#666; font-size:.85em; }
+  .feat { background:linear-gradient(135deg,#4D6BFE,#7a5cff); color:#fff; border-radius:12px; padding:20px 24px; margin:16px 0; }
+  .feat h2 { font-size:1.2em; margin-bottom:10px; }
+  .feat a { color:#fff; font-weight:700; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:10px 24px; border-radius:8px; margin:8px 8px 0 0; font-weight:600; }
+  .btn.gh { background:#24292f; }
+  .footer { text-align:center; color:#888; font-size:.85em; padding:32px 20px; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>🐳 awesome-dsh-list</h1>
+  <p>DeepSeek Harness（DSH）工具全量清单 —— GitHub topic:dsh-plugin 生态，按 star 排序</p>
+  <span class="tag">1008 个仓库 · 数据采集 2026-08-17</span>
+</div>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>1008</b><span>收录仓库总数</span></div>
+    <div class="stat"><b>57</b><span>star ≥ 500</span></div>
+    <div class="stat"><b>67</b><span>star 100-499</span></div>
+    <div class="stat"><b>349</b><span>star 10-99</span></div>
+    <div class="stat"><b>532</b><span>star 1-9</span></div>
+  </div>
+
+  <div class="feat">
+    <h2>🥇 作者推荐 · 法律 × DSH 双套件（前 15 位置）</h2>
+    <p style="margin-bottom:8px">「办案用 work-bench，发内容用 legal-ip」两包一核矩阵：</p>
+    <p><a href="https://github.com/kingselyjoe/dsh-legal-ip">kingselyjoe/dsh-legal-ip</a> — 律师自媒体套件（13 skills 内容流水线）</p>
+    <p><a href="https://github.com/kingselyjoe/dsh-legal-work-bench">kingselyjoe/dsh-legal-work-bench</a> — DSH 原生律师办公工作台（25 skills）</p>
+  </div>
+
+  <div class="card">
+    <h2>⭐ Top 项目（star ≥ 500，节选）</h2>
+    <div class="grid">
+      <div class="item"><b>⭐147,660 deepseek-ai/deepseek-harness</b><span>DSH 本体：Everything is a Plugin</span></div>
+      <div class="item"><b>⭐88,174 nexu-io/open-design</b><span>设计插件（Claude Design 平替）</span></div>
+      <div class="item"><b>⭐34,664 esengine/DeepSeek-Reasonix</b><span>DeepSeek 原生终端编码 agent</span></div>
+      <div class="item"><b>⭐28,863 volcengine/OpenViking</b><span>Agent 记忆库（字节）</span></div>
+      <div class="item"><b>⭐19,581 Nagi-ovo/voyager</b><span>多平台增强套件</span></div>
+      <div class="item"><b>⭐13,787 tt-a1i/archify</b><span>架构工作流 skill</span></div>
+      <div class="item"><b>⭐12,068 EverMind-AI/EverOS</b><span>Agent 记忆层</span></div>
+      <div class="item"><b>⭐11,820 walkinglabs/learn-harness-engineering</b><span>Harness 工程入门教程</span></div>
+      <div class="item"><b>⭐11,420 anywhere-labs/deepseek-harness-desktop</b><span>DSH 桌面端</span></div>
+      <div class="item"><b>⭐7,451 awesome-dsh-plugin/awesome-dsh-plugin</b><span>官方插件精选清单</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>📚 完整清单</h2>
+    <p>全部 1008 个仓库（按 star 分档：≥500 / 100-499 / 10-99 / 1-9 / 0）请查看 GitHub 仓库 README：</p>
+    <div style="margin-top:14px">
+      <a class="btn gh" href="https://github.com/kingselyjoe/awesome-dsh-list">GitHub 仓库（完整清单）</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🔗 相关清单</h2>
+    <div class="grid">
+      <div class="item"><b>awesome-legal-dsh</b><span>法律 × DSH 精选清单（两项目置顶）</span></div>
+      <div class="item"><b>dsh-legal-ip</b><span>律师自媒体套件</span></div>
+      <div class="item"><b>dsh-legal-work-bench</b><span>律师办公工作台</span></div>
+    </div>
+  </div>
+
+  <div style="text-align:center;margin-top:20px">
+    <a class="btn gh" href="https://github.com/kingselyjoe/awesome-dsh-list">GitHub</a>
+    <a class="btn" href="https://github.com/kingselyjoe/awesome-legal-dsh">awesome-legal-dsh</a>
+  </div>
+</div>
+
+<div class="footer">
+  数据源：GitHub topic:dsh-plugin（标签总数 6564，API 可取前 1000 + 补充）· MIT License © awesome-dsh-list contributors
+</div>
+</body>
+</html>
