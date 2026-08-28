@@ -1050,4 +1050,4 @@
 
 ## License
 
-MIT © awesome-dsh-list contributors
+MIT © awesome-dsh-list contributors- ⭐0 [quick123-666/dsh-Disciplined-Agent-Workshop](https://github.com/quick123-666/dsh-Disciplined-Agent-Workshop) — DSH 约束 LLM 实操教程(2 docs): 6 disciplines that stop an LLM from over-questioning and over-doing
