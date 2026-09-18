@@ -1042,6 +1042,10 @@
 
 ---
 
+## 相关目录
+
+- [AllDSH](https://www.alldsh.com)（[仓库](https://github.com/aixwork/alldsh)）—— 双语双层目录：人工评审的 curated 条目（每条带验证等级与可核查证据）+ 每日抓取的 `topic:dsh-plugin` 索引层（拒绝原因与覆盖率公开可审计）。本清单按 star 排序做全量发现，AllDSH 补充逐条证据与覆盖率审计。
+
 ## 维护
 
 - 收录源：GitHub topic:dsh-plugin（DSH 官方插件话题）+ dsh/deepseek-harness 关键词
